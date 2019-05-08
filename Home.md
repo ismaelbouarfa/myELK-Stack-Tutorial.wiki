@@ -110,3 +110,9 @@ As usual : `sudo apt-get install –y kibana`
 
 Edit `nano /etc/kibana/kibana.yml`, 
 By default, Kibana listens on localhost, so you have to change this to the IP address of the machine.
+After edit, 
+
+`systemctl start kibana`
+`systemctl enable kibana`
+
+You can add some security to Kibana with Nginx ! 
