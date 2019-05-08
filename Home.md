@@ -115,4 +115,8 @@ After edit,
 `systemctl start kibana`
 `systemctl enable kibana`
 
+Access Kibana with http://@ip:5601/ or http://server-name:5601
+Access ElasticSearch from the elasticsearch.url: "http://localhost:9200"
+
+
 You can add some security to Kibana with Nginx ! 
