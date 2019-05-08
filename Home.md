@@ -119,4 +119,16 @@ Access Kibana with `http://@ip:5601/` or `http://server-name:5601`
 
 
 
-You can add some security to Kibana with Nginx ! 
+## You can add some security to Kibana with Nginx ! 
+
+Install Nginx as usual with `sudo apt-get install -y nginx apache2-utils`
+Go to `cd /etc/nginx/` then `vim sites-available/kibana`
+Edit your security configuration ( I added an example in this rep)
+
+Then: `sudo htpasswd -c /etc/nginx/.kibana-user admin` and TYPE YOUR _secure_ PASSWORD
+Finally, `ln -s /etc/nginx/sites-available/kibana /etc/nginx/sites-enabled/`
+`nginx -t`
+`systemctl enable nginx`
+`systemctl restart nginx`
+
+
