@@ -109,14 +109,14 @@ Then:
 As usual : `sudo apt-get install –y kibana` 
 
 Edit `nano /etc/kibana/kibana.yml`, 
-By default, Kibana listens on localhost, so you have to change this to the IP address of the machine.
+By default, Kibana listens on localhost, so you have to change this to the IP address of the machine. Add the ElasticSearch URL `elasticsearch.url: "http://localhost:9200"`
 After edit, 
 
 `systemctl start kibana`
 `systemctl enable kibana`
 
-Access Kibana with http://@ip:5601/ or http://server-name:5601
-Access ElasticSearch from the elasticsearch.url: "http://localhost:9200"
+Access Kibana with `http://@ip:5601/` or `http://server-name:5601`
+
 
 
 You can add some security to Kibana with Nginx ! 
